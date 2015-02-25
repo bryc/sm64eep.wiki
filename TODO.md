@@ -26,3 +26,29 @@ for(var i = 0; i < 10; i++)
     document.body.appendChild(elem);
 } 
 ```
+
+Revisit the implementation of the **Interface**. Keep the same simple design. 
+Look into which method of DOM manipulation is best.
+
+Here is an interesting proposal: 
+```html
+<!doctype html>
+<html>
+    <head>
+        <title>sm64eep</title>
+        <meta charset="utf-8">
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <script src="sm64eep.js"></script>
+        <script>
+        window.addEventListener("load", function() {
+            var Editor = new SM64Editor();
+            Editor.init();
+        });
+        </script>
+    </head>
+    <body id="SM64Editor">SM64Editor did not initialize.</body>
+</html>
+```
+
+The `<body>` tag is empty, but has a very specific `id` set. The editor is designed to take up the entire page. 
+`Editor.go()` will replace the entire `body#SM64Editor` content with the actual editor. 
