@@ -25,6 +25,15 @@ for(var i = 0; i < 10; i++)
     })(i);
     document.body.appendChild(elem);
 } 
+
+// or 
+                        (function (param) {
+                            var o = elem(["input",{
+                                type:'checkbox',
+                                $_addEventListener: ["click", function(){ test(param); } ]
+                            }]);
+                            row.childNodes[1].appendChild(o);
+                       })(["flag",i,j]);
 ```
 
 Revisit the implementation of the **Interface**. Keep the same simple design. 
