@@ -3,6 +3,7 @@
 3. `param.type` should be `param.id`
 4. As-you-type input validation
 5. Less obtrusive method for assigning events and handling widget params.
+6. Use a function for setting filename, instead of referring to a Node directly. **Much** cleaner.
 
 
 ```js
