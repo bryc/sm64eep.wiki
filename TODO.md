@@ -6,6 +6,7 @@
 6. Use a function for setting filename, instead of referring to a Node directly. **Much** cleaner.
 7. The `grab` function should be a global method, not solely part of UIHandler - it is a utility function.
 
+**Note:** The metadata issue above can possibly be implemented using objects and prototypes?
 
 ```js
 // This is one prototype that could possibly be used to avoid Node modifying
