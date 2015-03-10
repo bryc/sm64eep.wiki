@@ -4,8 +4,7 @@
 4. As-you-type input validation
 5. Less obtrusive method for assigning events and handling widget params.
 6. Use a function for setting filename, instead of referring to a Node directly. **Much** cleaner.
-7. The `grab` function should be a global method, not solely part of UIHandler - it is a utility function.
-8. Rename `openFile` to `selectFile` or `chooseFile`.
+7. ~~_The `grab` function should be a global method, not solely part of UIHandler - it is a utility function._~~
 
 **Note:** The metadata issue above can possibly be implemented using objects and prototypes?
 
