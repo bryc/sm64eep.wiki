@@ -1,14 +1,22 @@
 1. Implement edit ability for Global values (Sound / Language)
 2. _As-you-type input validation (Low priority, since a simple parseInt does a lot of the work)_
 
-# File "Menu"
+# Redesign
+
+1. Rewrite the HTML generation code to be cleaner completely self-contained.
+2. Start the redesign. Make the interface more user-friendly, and give it a nice styled look.
+2. Implement "Dropdown" File menu - add options like Copy, Paste, Clear, Close, New, etc.
+3. Visual effect/flash that indicates to the user that a file was loaded / changed.
+2. Some form of indicator that unsaved changes were made - "Popup" message asking to confirm. (Low priority)
+
+## File "Menu"
 The GUI is currently very simple. There are buttons directly on the page for Save, Save As and Load, including a slot switch utility.
 
 In order to implement additional functions, such as Clear slot,  Copy / Paste slot, and Close file, a more concise UI should be used - such as a dropdown menu.
 
 This can be done best through a complete UI redesign. I may redesign the app once I am satisfied with the general functionality of the app being solid. 
 
-# Reimplement the HTML generation functions
+## Reimplement the HTML generation functions
 
 Revisit the implementation of the **Interface**. Keep the same simple design. 
 Look into which method of DOM manipulation is best.
@@ -37,7 +45,12 @@ The `<body>` tag is empty, but has a very specific `id` set. The editor is desig
 `Editor.go()` will replace the entire `body#SM64Editor` content with the actual editor. 
 
 
-## Generating HTML without modifying HTMLElement Object
+
+----------
+
+---------
+
+# Generating HTML without modifying HTMLElement Object
 
 Keeping this here just in case. I'm not planning to change it. I honestly can't think of a better way than assigning properties, besides using attributes such as `id="foo"` or `data-*="foo"`. There is also the choice of assigning _many_ different custom eventListeners to each element, like an anonymous function wrapper.
 
